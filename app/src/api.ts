@@ -2,7 +2,7 @@ export type Product = { id: string; name: string; description: string; price: nu
 export type CartItem = { product: Product; quantity: number };
 export type User = { id: number; email: string; role: string };
 
-export const API = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+export const API = (import.meta.env.VITE_API_URL || 'https://gadget-backend-1-production.up.railway.app').replace(/\/$/, '');
 export const money = (n: number) => new Intl.NumberFormat('en-NG', { style: 'currency', currency: 'NGN', maximumFractionDigits: 0 }).format(n);
 export const priceLabel = (p: Product) => (p.price > 0 ? money(p.price) : 'Price coming soon');
 export const canBuy = (p: Product) => p.price > 0 && p.stock > 0;
