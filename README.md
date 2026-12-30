@@ -15,4 +15,4 @@ npm run dev
 npm run build
 ```
 
-The site is deployed automatically to GitHub Pages when changes are pushed to `main`.
+The build writes the compiled site to the repository root for GitHub Pages' `main`-branch publishing source. Commit the generated `index.html` and `assets/` after changing the app.
