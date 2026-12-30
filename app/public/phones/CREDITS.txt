@@ -1,0 +1,12 @@
+Product photos from Wikimedia Commons, resized and cropped; the copies keep the licence of the original.
+
+iphone-15-pro.jpg: "Apple iPhone 15 Pro.jpg" by IPHONE 15, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Apple_iPhone_15_Pro.jpg
+samsung-galaxy-s24-ultra.jpg: "SAMSUNG Galaxy S24 Ultra.jpg" by Dinkun Chen, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:SAMSUNG_Galaxy_S24_Ultra.jpg
+tecno-camon-40-pro.jpg: "Tecno Camon 40 Pro 5G.jpg" by Meniirtjakarintan, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Tecno_Camon_40_Pro_5G.jpg
+infinix-hot-60-pro.jpg: "Infinix Hot 60 Pro.jpg" by Meniirtjakarintan, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Infinix_Hot_60_Pro.jpg
+redmi-note-10-pro.jpg: "Xiaomi Redmi Note 10 Pro.jpg" by Petar Milošević, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Xiaomi_Redmi_Note_10_Pro.jpg
